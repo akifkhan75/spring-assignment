@@ -27,7 +27,8 @@ public class ProductController {
     }
 
     @PostMapping
-    public Product addNewProduct(@PathVariable Product product) {
+    public Product addNewProduct(@RequestBody Product product) {
+        System.out.println(product + "this is product");
         return productService.addProduct(product);
     }
 

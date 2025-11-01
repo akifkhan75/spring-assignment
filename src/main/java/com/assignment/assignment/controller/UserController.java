@@ -27,7 +27,8 @@ public class UserController {
     }
 
     @PostMapping
-    public User addNewUser(@PathVariable User user) {
+    public User addNewUser(@RequestBody User user) {
+        System.out.println("this is user" + user);
         return userService.addUser(user);
     }
 
